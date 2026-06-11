@@ -11,4 +11,4 @@ See also:
 * [What is GCXP?](./What%20is%20GCXP%3F)
 * [Frequently Asked Questions](./Frequently%20Asked%20Questions)
 * [Building and running unit tests](./Building%20and%20running%20unit%20tests)
-    - [Building on Windows using Microsoft Visual C++](./Building%20on%20Windows%20using%20Microsoft%20Visual%20C++)
+    - [Building on Windows using Microsoft Visual C++](./Building-and-running-unit-tests#building-on-windows-using-microsoft-visual-c)
