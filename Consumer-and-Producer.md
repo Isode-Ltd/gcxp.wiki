@@ -56,3 +56,19 @@ So the full command will be something like:
 ```
 OPENSSL_CONF=/path/to/openssl.conf build/consumer/consumer peer.example.net 198.51.100.100 1077
 ``` 
+
+## Running Producer
+
+**Producer** takes three arguments.
+
+* _peer_ - hostname of the peer to connect to
+* _address_ - IP address of the peer to connect to
+* _port_ - port number on the peer to connect to
+
+The path to the openssl.conf will need to be passed using the OPENSSL_CONF
+
+So the full command will be something like:
+
+```
+OPENSSL_CONF=/path/to/openssl.conf build/producer/producer peer.example.net 198.51.101.101 1077
+``` 
